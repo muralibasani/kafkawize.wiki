@@ -1,8 +1,8 @@
 Welcome to the kafkawize wiki!
 
-We have the below features in our roadmap, and need your contribution.
+Next release 3.1
 
-* Delete Users, Teams, environments/clusters
-* Email notifications on every request/activity
-* SSL support (kafka AdminClient changes)
-* Show Configurational (for ex: topic partitions, acls) differences between Environments
+* Delete users, teams
+* Search filters in all interfaces
+* Few bug fixes
+* Code improvements
