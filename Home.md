@@ -1,8 +1,7 @@
 Welcome to the kafkawize wiki!
 
-Next release 3.1 in Sep 2019
+Next release
 
-* Delete users, teams
-* Search filters in all interfaces
-* Few bug fixes
-* Code improvements
+* Delete teams
+* Email notifications
+* Topic Promotions
